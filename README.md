@@ -80,3 +80,11 @@ On Ubuntu, some package names expose different command names by default:
 - `bat` installs `batcat`; this environment provides a `bat` symlink.
 
 Keeping these common command names available reduces friction for AI agents and shell snippets that assume the upstream tool names.
+
+## Quick Setup
+
+For Debian-based systems, install the baseline tools with:
+
+```bash
+sudo apt install -y ripgrep fd-find bat git gh git-delta diffstat jq yq moreutils make cmake ninja-build gcc g++ clang pkg-config python3 python3-pip python3-venv pipx nodejs npm golang-go cargo rustc shellcheck shfmt just entr tmux docker.io docker-compose-v2 strace ltrace gdb valgrind linux-tools-common lsof iproute2 netcat-openbsd nmap curl wget aria2 unzip zip tar gzip xz-utils zstd sqlite3
+```
